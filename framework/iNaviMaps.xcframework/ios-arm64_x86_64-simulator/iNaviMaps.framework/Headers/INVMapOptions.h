@@ -171,6 +171,14 @@ INV_EXPORT
  */
 @property(nonatomic, getter=isIndoorMapEnabled) BOOL indoorMapEnabled;
 
+/**
+ 지도 라벨을 기기 글꼴로 그릴지 여부를 나타내는 속성.
+
+ 지도를 만들 때만 적용됩니다.<br>
+ 기본값은 `NO`입니다.
+ */
+@property(nonatomic, getter=isLocalIdeographFontFamilyEnabled) BOOL localIdeographFontFamilyEnabled;
+
 @end
 
 NS_ASSUME_NONNULL_END

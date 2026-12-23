@@ -22,6 +22,7 @@ NS_ASSUME_NONNULL_BEGIN
 @class INVMapStyle;
 @class INVPoi;
 @class INVFloor;
+@class INVPlace;
 
 @protocol INVMapViewDelegate;
 
@@ -406,6 +407,9 @@ IB_DESIGNABLE
 /**
  실내지도 활성화 여부를 나타내는 속성.
 
+ 활성화하면 카메라 위치와 줌에 따라 자동으로 표출됩니다.
+ `setIndoorPlace:floorId:`로 장소를 지정한 동안에는 수동으로, 지정한 장소가 계속 표출됩니다.
+
  기본값은 `YES`입니다.
  */
 @property(nonatomic, getter=isIndoorMapEnabled) IBInspectable BOOL indoorMapEnabled;
@@ -419,6 +423,32 @@ IB_DESIGNABLE
 @param floor 설정할 층 정보.
 */
 - (void)setIndoorFloor:(INVFloor * _Nonnull)floor;
+
+/**
+실내지도를 제공하는 전체 장소와 각 장소의 층을 조회합니다.
+
+장소 정보를 이미 받았으면 바로, 아니면 받은 뒤에 메인 스레드에서 `completion`을 한 번 호출합니다.
+
+@param completion 전체 장소 목록을 전달받는 블록.
+*/
+- (void)getIndoorPlacesWithCompletion:(void (^)(NSArray<INVPlace *> *places))completion NS_SWIFT_DISABLE_ASYNC;
+
+/**
+실내지도로 표출할 장소와 층을 지정합니다.
+
+실내지도는 기본적으로 자동이며, 카메라 위치와 줌에 따라 장소가 표출되거나 숨겨집니다.
+장소를 직접 지정하면 수동으로 바뀌어, 카메라와 관계없이 지정한 장소가 계속 표출됩니다.
+`placeId`에 `nil`을 전달하면 지정이 해제되고 자동으로 돌아갑니다. 카메라는 이동하지 않습니다.
+
+- `indoorMapEnabled`가 `NO`이면 표출되지 않으며, 다시 `YES`로 바꾸면 지정한 장소가 표출됩니다.
+- 실내지도 데이터가 제공되는 줌보다 축소하거나 실내지도를 지원하지 않는 지도 스타일이면 화면에 보이지 않지만, 지정은 유지됩니다.
+- 장소나 층을 찾을 수 없으면 무시하고 현재 상태를 유지합니다.
+- 장소 정보를 받기 전에 지정하면 받은 뒤에 표출됩니다. 이때 장소나 층을 찾을 수 없으면 자동으로 돌아갑니다.
+
+@param placeId 표출할 장소 ID. `nil`이면 지정을 해제합니다.
+@param floorId 표출할 층 ID. `nil`이면 마지막으로 선택한 층, 없으면 기본 층을 표출합니다.
+*/
+- (void)setIndoorPlace:(nullable NSNumber *)placeId floorId:(nullable NSString *)floorId;
 
 @end
 

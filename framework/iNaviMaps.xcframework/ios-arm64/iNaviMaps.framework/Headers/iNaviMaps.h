@@ -47,3 +47,4 @@ FOUNDATION_EXPORT INV_EXPORT const unsigned char iNaviMapsVersionString[];
 #import "INVMapStyle.h"
 #import "INVPoi.h"
 #import "INVFloor.h"
+#import "INVPlace.h"

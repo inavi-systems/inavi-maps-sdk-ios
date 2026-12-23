@@ -98,7 +98,7 @@
 		</data>
 		<key>Headers/INVMapOptions.h</key>
 		<data>
-		2Xh5RX+GJYN3lWOBMTHpbURSQ5k=
+		As67c3DNV423GF1pDMj4xyZOY3c=
 		</data>
 		<key>Headers/INVMapSdk.h</key>
 		<data>
@@ -123,6 +123,10 @@
 		<key>Headers/INVMultiLine.h</key>
 		<data>
 		RVm+qUhgSy3dz0zhmZO3CjzKV0o=
+		</data>
+		<key>Headers/INVPlace.h</key>
+		<data>
+		PRTSLT9fYeyXUmmWFO0h3XblPuI=
 		</data>
 		<key>Headers/INVPoi.h</key>
 		<data>
@@ -170,7 +174,7 @@
 		</data>
 		<key>Headers/InaviMapView.h</key>
 		<data>
-		MpUkFSP83M8uR6GAROS0mKqwZvc=
+		oO4SXsTP4GzllmXC2GiY3F2POvw=
 		</data>
 		<key>Headers/iNaviMaps-Swift.h</key>
 		<data>
@@ -178,7 +182,7 @@
 		</data>
 		<key>Headers/iNaviMaps.h</key>
 		<data>
-		zhhEmewQUVyPL8VmmIsTyKT/42o=
+		G+CAjUj4mi9jMbCmM7FBHhl81ss=
 		</data>
 		<key>INVLegalNoticeViewController.nib</key>
 		<data>
@@ -190,7 +194,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		8SAFq1jiuw41V6HNH3g6U+VlgsA=
+		QN9LXvqUxEGSLaWFd953BRpGy84=
 		</data>
 		<key>LICENSE</key>
 		<data>
@@ -214,7 +218,7 @@
 		</data>
 		<key>Modules/iNaviMaps.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		dbi6xuIZ8JF2/jc9U3cPfKeoevk=
+		PsXh/px18+wuSSVSsblNl9GtVFI=
 		</data>
 		<key>Modules/iNaviMaps.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -234,7 +238,7 @@
 		</data>
 		<key>Modules/iNaviMaps.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		wYtTyWVCha5BPVQerV9fCOgsNeo=
+		A81/PCz9pi3EMT6Fh8z/DsIIYTE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -466,7 +470,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xbahvAexeQrrjUQiNYUA3vO0sHJpS+uk8DnVcZJT2/c=
+			VyLXiyrako4CWBCibbBIgKI5txUs0QYQ+yS8Yckm9j4=
 			</data>
 		</dict>
 		<key>Headers/INVMapSdk.h</key>
@@ -509,6 +513,13 @@
 			<key>hash2</key>
 			<data>
 			SLoP0Csqvk6Q94n2ZL0lzuHNglsxWn3R3qcxCjYcTxw=
+			</data>
+		</dict>
+		<key>Headers/INVPlace.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2xmRYmuCckr3oEQ/GULCGJ9Mnlj+QJo7KWQE2eyIEX4=
 			</data>
 		</dict>
 		<key>Headers/INVPoi.h</key>
@@ -592,7 +603,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iBxJ3FTwhYiPeA8vqtmr58mbtfvpTHjg5xwXU2zKg8A=
+			NNZdOZ2bUBjTyHA0/OBY7egB+KJb6kGpU8XUDnZljWc=
 			</data>
 		</dict>
 		<key>Headers/iNaviMaps-Swift.h</key>
@@ -606,7 +617,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uCGcn+rX+ZdGxRRCQSBe6rSlt/oHC7OBGObDCvsBL0A=
+			5n7Rnadh8t0rWPWvuq3F7rQUD+oTZcq+z4FxZ8aWFnA=
 			</data>
 		</dict>
 		<key>INVLegalNoticeViewController.nib</key>
@@ -662,7 +673,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			H+O3N0H+Z9jMtqq/NcJX0R5dTSNw2V9tJGu2kO7iCHw=
+			AB8N1yAE2fEltpTy4u449Pc00b+Cp1SOMY38JDr70HA=
 			</data>
 		</dict>
 		<key>Modules/iNaviMaps.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -697,7 +708,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CHrCECVvtNMWDk92lsj+4EibbYetmlkm+W84c5FGBEw=
+			nuRO53Pp0oIUZrncVwojrPPf8FRgBrDngys6Gddxfs4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
